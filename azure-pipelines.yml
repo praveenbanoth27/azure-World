@@ -1,0 +1,17 @@
+
+trigger:
+  - main
+
+pool:
+  vmImage: 'ubuntu-latest'
+
+steps:
+  - script: echo "Welcome to Azure DevOps CI/CD"
+    displayName: 'First CI Pipeline'
+
+  - script: echo "GitHub integration successful"
+    displayName: 'Check GitHub connection'
+
+  - script: |
+      echo "Build completed successfully"
+    displayName: 'Build Application'
